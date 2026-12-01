@@ -121,9 +121,15 @@ footer{border-top:1px solid var(--line);color:var(--sub);font-size:.8rem}footer 
 .lab .intro{max-width:760px;margin:0 0 18px}
 .lab .map{display:block;background:var(--card);border:1px solid var(--line);padding:14px;margin:0 auto 14px;max-width:800px}
 .lab .map img{display:block;width:100%;margin:0}
-.lab ol.th{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px 20px}
-.lab ol.th li{border-left:3px solid var(--accent);padding:2px 0 2px 12px;line-height:1.6}
-.lab ol.th li span{display:block;font-size:.75rem;color:var(--sub)}
+.lab ol.th{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.lab ol.th li{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.lab ol.th .im{display:block;aspect-ratio:16/10;overflow:hidden;background:#eef1f4}.lab ol.th .im img{display:block;width:100%;height:100%;object-fit:cover}
+.lab ol.th .tb{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.lab ol.th .no{font-size:.72rem;color:var(--accent);letter-spacing:.06em;font-weight:600}
+.lab ol.th b{display:block;font-size:1rem;line-height:1.5;margin:2px 0 6px;word-break:keep-all;overflow-wrap:anywhere}
+.lab ol.th p{margin:0 0 10px;font-size:.84rem;line-height:1.75;color:#3a4550}
+.lab ol.th .ln{margin:auto 0 0;font-size:.8rem;line-height:1.7}.lab ol.th .ln a{display:block}
+@media (max-width:980px){.lab ol.th{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.lab ol.th{grid-template-columns:1fr}}
 .lab .more{margin:12px 0 0;font-size:.92rem}
 .lab .now{margin:26px 0 0}.lab .now h3{font-size:1rem;margin:0 0 10px}.lab .now .cols{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}.lab .now .tg{margin:0 0 4px;font-size:.8rem;color:var(--sub)}.lab .now ul{margin:0;padding:0 0 0 1.1em;font-size:.86rem;line-height:1.65}.lab .now li{margin:0 0 4px}@media (max-width:760px){.lab .now .cols{grid-template-columns:1fr}}
 .lab .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.lab .card .bd{padding:8px 12px 12px}.lab .card b{font-size:.88rem;line-height:1.5}.lab .card .d{font-size:.72rem}.lab .card .tag{font-size:.66rem}@media (max-width:900px) and (min-width:641px){.lab .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.lab .grid{grid-template-columns:1fr}}
